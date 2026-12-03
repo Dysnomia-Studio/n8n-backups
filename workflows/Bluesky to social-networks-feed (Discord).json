@@ -1,7 +1,7 @@
 {
   "active": true,
   "activeVersion": {
-    "versionId": "45cca62e-a2b6-424b-bd93-1a0219a7fc0a",
+    "versionId": "e9f35ed6-30cc-4355-8342-4c60c1dc0637",
     "workflowId": "XJIn9kDxBUdVq0nw",
     "nodes": [
       {
@@ -121,7 +121,7 @@
       },
       {
         "parameters": {
-          "jsCode": "return [\n  { value: \"Manufactur'inc\" },\n  { value: \"Manufacturinc\" },\n  { value: \"Alchemistry\" },\n  { value: \"Dysnomia\" },\n  { value: \"Logistik\" }\n]"
+          "jsCode": "return [\n  { value: \"Manufactur'inc\" },\n  { value: \"Manufacturinc\" },\n  { value: \"Alchemistry\" },\n  { value: \"Dysnomia\" },\n  { value: \"Logistik\" },\n  { value: \"Slopinator\" },\n  { value: \"Slop-inator\" },\n]"
         },
         "id": "a765dc01-6fcf-4208-8afd-89953536a8f5",
         "name": "Set items",
@@ -414,13 +414,13 @@
     },
     "nodeGroups": [],
     "authors": "Axel Soupé",
-    "name": "Version 45cca62e",
+    "name": "Version e9f35ed6",
     "description": "",
     "autosaved": true,
-    "createdAt": "2026-07-15T16:12:36.068Z",
-    "updatedAt": "2026-07-15T16:12:43.000Z"
+    "createdAt": "2026-12-03T12:13:41.559Z",
+    "updatedAt": "2026-12-03T12:13:44.000Z"
   },
-  "activeVersionId": "45cca62e-a2b6-424b-bd93-1a0219a7fc0a",
+  "activeVersionId": "e9f35ed6-30cc-4355-8342-4c60c1dc0637",
   "connections": {
     "Discord": {
       "main": [
@@ -673,7 +673,7 @@
     },
     {
       "parameters": {
-        "jsCode": "return [\n  { value: \"Manufactur'inc\" },\n  { value: \"Manufacturinc\" },\n  { value: \"Alchemistry\" },\n  { value: \"Dysnomia\" },\n  { value: \"Logistik\" }\n]"
+        "jsCode": "return [\n  { value: \"Manufactur'inc\" },\n  { value: \"Manufacturinc\" },\n  { value: \"Alchemistry\" },\n  { value: \"Dysnomia\" },\n  { value: \"Logistik\" },\n  { value: \"Slopinator\" },\n  { value: \"Slop-inator\" },\n]"
       },
       "id": "a765dc01-6fcf-4208-8afd-89953536a8f5",
       "name": "Set items",
@@ -865,6 +865,6 @@
     }
   ],
   "triggerCount": 1,
-  "updatedAt": "2026-07-15T16:12:36.066Z",
-  "versionId": "45cca62e-a2b6-424b-bd93-1a0219a7fc0a"
+  "updatedAt": "2026-12-03T12:13:41.557Z",
+  "versionId": "e9f35ed6-30cc-4355-8342-4c60c1dc0637"
 }
