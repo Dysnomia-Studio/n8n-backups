@@ -1,43 +1,9 @@
 {
   "active": true,
   "activeVersion": {
-    "versionId": "0c856c5d-79ef-4dc1-91dc-a644ed734a9e",
+    "versionId": "6a18ebc7-6411-49fe-80ae-c5033cf21bd9",
     "workflowId": "9xBZjNJbxXDjOYHT",
     "nodes": [
-      {
-        "parameters": {
-          "conditions": {
-            "options": {
-              "caseSensitive": true,
-              "leftValue": "",
-              "typeValidation": "strict",
-              "version": 3
-            },
-            "conditions": [
-              {
-                "id": "edebbb30-adb2-4953-a5ae-8f7ddaf0eaae",
-                "leftValue": "",
-                "rightValue": "",
-                "operator": {
-                  "type": "string",
-                  "operation": "equals",
-                  "name": "filter.operator.equals"
-                }
-              }
-            ],
-            "combinator": "and"
-          },
-          "options": {}
-        },
-        "type": "n8n-nodes-base.filter",
-        "typeVersion": 2.3,
-        "position": [
-          480,
-          -272
-        ],
-        "id": "5298c974-4050-44db-8820-41d4b5ecbce1",
-        "name": "Filter out topics"
-      },
       {
         "parameters": {
           "assignments": {
@@ -77,12 +43,12 @@
       {
         "parameters": {
           "mode": "runOnceForEachItem",
-          "jsCode": "const scoreData = {\n  // Location-related topics\n  \"austria\": -1,\n  \"berlin\": -1,\n  \"denmark\": -1,\n  \"deutschland\": -1,\n  \"dresden\": -1,\n  \"duisburg\": -1,\n  \"europe\": -1,\n  \"filipin \": -1,\n  \"frankfurt\": -1,\n  \"hamburg\": -1,\n  \"indonesia\": -1,\n  \"iran\": -1,\n  \"köln\": -1,\n  \"luhansk\": -1,\n  \"mariupol\": -1,\n  \"malaysia\": -1,\n  \" nrw \": -1,\n  \"rhein\": -1,\n  \"rhine\": -1,\n  \"russia\": -1,\n  \"rusia\": -1,\n  \"slovak\": -1,\n  \"sloven\": -1,\n  \"sverige\": -1,\n  \"sweden\": -1,\n  \"serbia\": -1,\n  \"slovakia\": -1,\n  \"swiss\": -1,\n  \"switzerland\": -1,\n  // Delivery-related topics\n  \"amazon\": -10,\n  \"dhl\": -100,\n  \"e-commerce\": -100,\n  \"radLogistik\": -10,\n  // War-related topics\n  \"azov\": \"-100\",\n  \"defence\": -1,\n  \"forces\": -1,\n  \"krieg\": -100,\n  \"helikopter\": -100,\n  \"helikoptrar\": -100,\n  \"militär\": -100,\n  \"millitär\": -100,\n  \"militar\": -100,\n  \"millitar\": -100,\n  \"nato\": -10,\n  \"offensive\": -10,\n  \"russland\": -100,\n  \"ukrain\": -100,\n  \"war\": -100,\n  \"putin\": -100,\n  \"trump\": -100,\n  // Game-related topic\n  \"game\": 100,\n  \"hacking\": \"5\",\n  \"merge\": 5,\n  \"mods\": -1,\n  \"minecraft\": -10,\n  \"stardew\": -10,\n  \"steam\": 100,\n  \"train\": 10,\n  // Other topics\n  \"aktien\": -1,\n  \" ai \": -100,\n  \" ai-\": -100,\n  \"bahnhof\": 10,\n  \"crypto\": -100,\n  \"financ\": -1,\n  \"finanz\": -1,\n  \"intern\": -1,\n  \"investment\": -100,\n  \"job\": -1,\n  \"karriere\": -1,\n  \"legal\": -1,\n  \"logistikbranche\": -2,\n  \"mature\": -100,\n  \"news\": -1,\n  \"nsfw\": -100,\n  \"politik\": -1,\n  \"presse\": -1,\n  \"stream\": 5,\n  \"schiffen\": -1,\n  \"truck\": -1,\n  \"lkw\": -1,\n  \"twitch\": 5,\n  \"university\": -1,\n  // Other \"brands\" with the same name\n  \"eris dysnomia\": -250,\n  \"mother dysnomia\": -10,\n  \"dawn of midi\": -10,\n  \"katadata\": -10,\n  \"idntimes\": -10,\n  \"logistik heute\": -10,\n  \"logistik-heute\": -10,\n  \"tempo media\": -10,\n  \"kumparan\": -10,\n  \"marketocean\": -10,\n  \"siemens\": -10,\n  \"db cargo\": -10,\n  \".id\": -10,\n  \"opsiiin\": -10,\n  \"gmbh\": -10,\n};\n\nlet score = 0;\nconst loweredText = $input.item.json.text.toLowerCase();\nfor(const scoreItemKey in scoreData) {\n  if(loweredText.includes(scoreItemKey)) {\n    score += scoreData[scoreItemKey];\n  }  \n}\n\nreturn {\n  valid: score > -1  \n};"
+          "jsCode": "const scoreData = {\n  // Location-related topics\n  \"austria\": -1,\n  \"berlin\": -1,\n  \"denmark\": -1,\n  \"deutschland\": -1,\n  \"dresden\": -1,\n  \"duisburg\": -1,\n  \"europe\": -1,\n  \"filipin \": -1,\n  \"frankfurt\": -1,\n  \"hamburg\": -1,\n  \"indonesia\": -1,\n  \"iran\": -1,\n  \"köln\": -1,\n  \"luhansk\": -1,\n  \"mariupol\": -1,\n  \"malaysia\": -1,\n  \" nrw \": -1,\n  \"rhein\": -1,\n  \"rhine\": -1,\n  \"russia\": -1,\n  \"rusia\": -1,\n  \"slovak\": -1,\n  \"sloven\": -1,\n  \"sverige\": -1,\n  \"sweden\": -1,\n  \"serbia\": -1,\n  \"slovakia\": -1,\n  \"swiss\": -1,\n  \"switzerland\": -1,\n  // Delivery-related topics\n  \"amazon\": -10,\n  \"dhl\": -100,\n  \"e-commerce\": -100,\n  \"radLogistik\": -10,\n  // War-related topics\n  \"azov\": \"-100\",\n  \"defence\": -1,\n  \"forces\": -1,\n  \"krieg\": -100,\n  \"helikopter\": -100,\n  \"helikoptrar\": -100,\n  \"militär\": -100,\n  \"millitär\": -100,\n  \"militar\": -100,\n  \"millitar\": -100,\n  \"nato\": -10,\n  \"offensive\": -10,\n  \"russland\": -100,\n  \"ukrain\": -100,\n  \"war\": -100,\n  \"putin\": -100,\n  \"trump\": -100,\n  \"zelensky\": -100,\n  // Game-related topic\n  \"game\": 100,\n  \"hacking\": \"5\",\n  \"merge\": 5,\n  \"mods\": -1,\n  \"minecraft\": -10,\n  \"stardew\": -10,\n  \"steam\": 100,\n  \"train\": 10,\n  // Other topics\n  \"aktien\": -1,\n  \" ai \": -100,\n  \" ai-\": -100,\n  \"bahnhof\": 10,\n  \"crypto\": -100,\n  \"financ\": -1,\n  \"finanz\": -1,\n  \"intern\": -1,\n  \"investment\": -100,\n  \"job\": -1,\n  \"karriere\": -1,\n  \"legal\": -1,\n  \"logistikbranche\": -2,\n  \"mature\": -100,\n  \"news\": -1,\n  \"nsfw\": -100,\n  \"politik\": -1,\n  \"presse\": -1,\n  \"stream\": 5,\n  \"schiffen\": -1,\n  \"truck\": -1,\n  \"lkw\": -1,\n  \"twitch\": 5,\n  \"university\": -1,\n  // Other \"brands\" with the same name\n  \"eris dysnomia\": -250,\n  \"mother dysnomia\": -10,\n  \"dawn of midi\": -10,\n  \"katadata\": -10,\n  \"idntimes\": -10,\n  \"logistik heute\": -10,\n  \"logistik-heute\": -10,\n  \"tempo media\": -10,\n  \"kumparan\": -10,\n  \"marketocean\": -10,\n  \"siemens\": -10,\n  \"db cargo\": -10,\n  \".id\": -10,\n  \"opsiiin\": -10,\n  \"gmbh\": -10,\n\n  \"alchemistry\": 1,\n  \"extortion\": 1,\n  \"dysnomia\": 1,\n  \"slop-inator\": 1,\n  \"slopinator\": 1,\n};\n\nlet score = 0;\nconst loweredText = $input.item.json.text.toLowerCase();\nfor(const scoreItemKey in scoreData) {\n  if(loweredText.includes(scoreItemKey)) {\n    score += scoreData[scoreItemKey];\n  }  \n}\n\nreturn {\n  valid: score > 0  \n};"
         },
         "type": "n8n-nodes-base.code",
         "typeVersion": 2,
         "position": [
-          272,
+          352,
           -272
         ],
         "id": "b6edfb2c-280a-4a7c-ba1d-fa87219f28e5",
@@ -101,16 +67,11 @@
           ]
         ]
       },
-      "Filter out topics": {
-        "main": [
-          []
-        ]
-      },
       "Code in JavaScript": {
         "main": [
           [
             {
-              "node": "Filter out topics",
+              "node": "Return",
               "type": "main",
               "index": 0
             }
@@ -120,13 +81,13 @@
     },
     "nodeGroups": [],
     "authors": "Axel Soupé",
-    "name": "Version 0c856c5d",
+    "name": "Version 6a18ebc7",
     "description": "",
     "autosaved": true,
-    "createdAt": "2026-08-22T08:02:38.006Z",
-    "updatedAt": "2026-08-22T08:02:55.000Z"
+    "createdAt": "2026-12-03T12:15:14.968Z",
+    "updatedAt": "2026-12-03T12:15:17.000Z"
   },
-  "activeVersionId": "0c856c5d-79ef-4dc1-91dc-a644ed734a9e",
+  "activeVersionId": "6a18ebc7-6411-49fe-80ae-c5033cf21bd9",
   "connections": {
     "Start": {
       "main": [
@@ -139,16 +100,11 @@
         ]
       ]
     },
-    "Filter out topics": {
-      "main": [
-        []
-      ]
-    },
     "Code in JavaScript": {
       "main": [
         [
           {
-            "node": "Filter out topics",
+            "node": "Return",
             "type": "main",
             "index": 0
           }
@@ -163,40 +119,6 @@
   "name": "Filter-out social posts",
   "nodeGroups": [],
   "nodes": [
-    {
-      "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 3
-          },
-          "conditions": [
-            {
-              "id": "edebbb30-adb2-4953-a5ae-8f7ddaf0eaae",
-              "leftValue": "",
-              "rightValue": "",
-              "operator": {
-                "type": "string",
-                "operation": "equals",
-                "name": "filter.operator.equals"
-              }
-            }
-          ],
-          "combinator": "and"
-        },
-        "options": {}
-      },
-      "type": "n8n-nodes-base.filter",
-      "typeVersion": 2.3,
-      "position": [
-        480,
-        -272
-      ],
-      "id": "5298c974-4050-44db-8820-41d4b5ecbce1",
-      "name": "Filter out topics"
-    },
     {
       "parameters": {
         "assignments": {
@@ -236,12 +158,12 @@
     {
       "parameters": {
         "mode": "runOnceForEachItem",
-        "jsCode": "const scoreData = {\n  // Location-related topics\n  \"austria\": -1,\n  \"berlin\": -1,\n  \"denmark\": -1,\n  \"deutschland\": -1,\n  \"dresden\": -1,\n  \"duisburg\": -1,\n  \"europe\": -1,\n  \"filipin \": -1,\n  \"frankfurt\": -1,\n  \"hamburg\": -1,\n  \"indonesia\": -1,\n  \"iran\": -1,\n  \"köln\": -1,\n  \"luhansk\": -1,\n  \"mariupol\": -1,\n  \"malaysia\": -1,\n  \" nrw \": -1,\n  \"rhein\": -1,\n  \"rhine\": -1,\n  \"russia\": -1,\n  \"rusia\": -1,\n  \"slovak\": -1,\n  \"sloven\": -1,\n  \"sverige\": -1,\n  \"sweden\": -1,\n  \"serbia\": -1,\n  \"slovakia\": -1,\n  \"swiss\": -1,\n  \"switzerland\": -1,\n  // Delivery-related topics\n  \"amazon\": -10,\n  \"dhl\": -100,\n  \"e-commerce\": -100,\n  \"radLogistik\": -10,\n  // War-related topics\n  \"azov\": \"-100\",\n  \"defence\": -1,\n  \"forces\": -1,\n  \"krieg\": -100,\n  \"helikopter\": -100,\n  \"helikoptrar\": -100,\n  \"militär\": -100,\n  \"millitär\": -100,\n  \"militar\": -100,\n  \"millitar\": -100,\n  \"nato\": -10,\n  \"offensive\": -10,\n  \"russland\": -100,\n  \"ukrain\": -100,\n  \"war\": -100,\n  \"putin\": -100,\n  \"trump\": -100,\n  // Game-related topic\n  \"game\": 100,\n  \"hacking\": \"5\",\n  \"merge\": 5,\n  \"mods\": -1,\n  \"minecraft\": -10,\n  \"stardew\": -10,\n  \"steam\": 100,\n  \"train\": 10,\n  // Other topics\n  \"aktien\": -1,\n  \" ai \": -100,\n  \" ai-\": -100,\n  \"bahnhof\": 10,\n  \"crypto\": -100,\n  \"financ\": -1,\n  \"finanz\": -1,\n  \"intern\": -1,\n  \"investment\": -100,\n  \"job\": -1,\n  \"karriere\": -1,\n  \"legal\": -1,\n  \"logistikbranche\": -2,\n  \"mature\": -100,\n  \"news\": -1,\n  \"nsfw\": -100,\n  \"politik\": -1,\n  \"presse\": -1,\n  \"stream\": 5,\n  \"schiffen\": -1,\n  \"truck\": -1,\n  \"lkw\": -1,\n  \"twitch\": 5,\n  \"university\": -1,\n  // Other \"brands\" with the same name\n  \"eris dysnomia\": -250,\n  \"mother dysnomia\": -10,\n  \"dawn of midi\": -10,\n  \"katadata\": -10,\n  \"idntimes\": -10,\n  \"logistik heute\": -10,\n  \"logistik-heute\": -10,\n  \"tempo media\": -10,\n  \"kumparan\": -10,\n  \"marketocean\": -10,\n  \"siemens\": -10,\n  \"db cargo\": -10,\n  \".id\": -10,\n  \"opsiiin\": -10,\n  \"gmbh\": -10,\n};\n\nlet score = 0;\nconst loweredText = $input.item.json.text.toLowerCase();\nfor(const scoreItemKey in scoreData) {\n  if(loweredText.includes(scoreItemKey)) {\n    score += scoreData[scoreItemKey];\n  }  \n}\n\nreturn {\n  valid: score > -1  \n};"
+        "jsCode": "const scoreData = {\n  // Location-related topics\n  \"austria\": -1,\n  \"berlin\": -1,\n  \"denmark\": -1,\n  \"deutschland\": -1,\n  \"dresden\": -1,\n  \"duisburg\": -1,\n  \"europe\": -1,\n  \"filipin \": -1,\n  \"frankfurt\": -1,\n  \"hamburg\": -1,\n  \"indonesia\": -1,\n  \"iran\": -1,\n  \"köln\": -1,\n  \"luhansk\": -1,\n  \"mariupol\": -1,\n  \"malaysia\": -1,\n  \" nrw \": -1,\n  \"rhein\": -1,\n  \"rhine\": -1,\n  \"russia\": -1,\n  \"rusia\": -1,\n  \"slovak\": -1,\n  \"sloven\": -1,\n  \"sverige\": -1,\n  \"sweden\": -1,\n  \"serbia\": -1,\n  \"slovakia\": -1,\n  \"swiss\": -1,\n  \"switzerland\": -1,\n  // Delivery-related topics\n  \"amazon\": -10,\n  \"dhl\": -100,\n  \"e-commerce\": -100,\n  \"radLogistik\": -10,\n  // War-related topics\n  \"azov\": \"-100\",\n  \"defence\": -1,\n  \"forces\": -1,\n  \"krieg\": -100,\n  \"helikopter\": -100,\n  \"helikoptrar\": -100,\n  \"militär\": -100,\n  \"millitär\": -100,\n  \"militar\": -100,\n  \"millitar\": -100,\n  \"nato\": -10,\n  \"offensive\": -10,\n  \"russland\": -100,\n  \"ukrain\": -100,\n  \"war\": -100,\n  \"putin\": -100,\n  \"trump\": -100,\n  \"zelensky\": -100,\n  // Game-related topic\n  \"game\": 100,\n  \"hacking\": \"5\",\n  \"merge\": 5,\n  \"mods\": -1,\n  \"minecraft\": -10,\n  \"stardew\": -10,\n  \"steam\": 100,\n  \"train\": 10,\n  // Other topics\n  \"aktien\": -1,\n  \" ai \": -100,\n  \" ai-\": -100,\n  \"bahnhof\": 10,\n  \"crypto\": -100,\n  \"financ\": -1,\n  \"finanz\": -1,\n  \"intern\": -1,\n  \"investment\": -100,\n  \"job\": -1,\n  \"karriere\": -1,\n  \"legal\": -1,\n  \"logistikbranche\": -2,\n  \"mature\": -100,\n  \"news\": -1,\n  \"nsfw\": -100,\n  \"politik\": -1,\n  \"presse\": -1,\n  \"stream\": 5,\n  \"schiffen\": -1,\n  \"truck\": -1,\n  \"lkw\": -1,\n  \"twitch\": 5,\n  \"university\": -1,\n  // Other \"brands\" with the same name\n  \"eris dysnomia\": -250,\n  \"mother dysnomia\": -10,\n  \"dawn of midi\": -10,\n  \"katadata\": -10,\n  \"idntimes\": -10,\n  \"logistik heute\": -10,\n  \"logistik-heute\": -10,\n  \"tempo media\": -10,\n  \"kumparan\": -10,\n  \"marketocean\": -10,\n  \"siemens\": -10,\n  \"db cargo\": -10,\n  \".id\": -10,\n  \"opsiiin\": -10,\n  \"gmbh\": -10,\n\n  \"alchemistry\": 1,\n  \"extortion\": 1,\n  \"dysnomia\": 1,\n  \"slop-inator\": 1,\n  \"slopinator\": 1,\n};\n\nlet score = 0;\nconst loweredText = $input.item.json.text.toLowerCase();\nfor(const scoreItemKey in scoreData) {\n  if(loweredText.includes(scoreItemKey)) {\n    score += scoreData[scoreItemKey];\n  }  \n}\n\nreturn {\n  valid: score > 0  \n};"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        272,
+        352,
         -272
       ],
       "id": "b6edfb2c-280a-4a7c-ba1d-fa87219f28e5",
@@ -265,6 +187,6 @@
   ],
   "tags": [],
   "triggerCount": 0,
-  "updatedAt": "2026-08-22T08:02:38.004Z",
-  "versionId": "0c856c5d-79ef-4dc1-91dc-a644ed734a9e"
+  "updatedAt": "2026-12-03T12:15:14.967Z",
+  "versionId": "6a18ebc7-6411-49fe-80ae-c5033cf21bd9"
 }
